@@ -304,7 +304,6 @@
 /* ---- Footer columns: brand · explore · services · connect ---- */
 .scl-home .footer-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,4vw,55px);align-items:start;padding-bottom:65px}
 .scl-home .footer-col--brand p{max-width:320px}
-.scl-home .footer .footer-location{display:flex;flex-direction:column;margin:26px 0 0;font-style:normal;font-size:12px;line-height:1.8;color:var(--text-body)}
 .scl-home .footer-social{display:flex;gap:14px;margin-top:14px}
 .scl-home .footer .footer-social a{display:inline-grid;place-items:center;width:60px;height:60px;margin-inline-start:-8px;line-height:1;color:var(--tint-violet-200);transition:color .3s,transform .3s}
 .scl-home .footer .footer-social a:hover{color:#fff;transform:translateY(-2px)}

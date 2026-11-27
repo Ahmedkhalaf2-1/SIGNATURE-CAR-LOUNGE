@@ -993,6 +993,5 @@ export const arSA: Record<string, string> = {
   "Jeddah 23715": "جدة 23715",
   "GET DIRECTIONS": "الاتجاهات",
   "Saudi Arabia": "المملكة العربية السعودية",
-  "Building 7490, King Abdulaziz Rd": "مبنى 7490، طريق الملك عبدالعزيز",
   "Follow Signature Car Lounge on Instagram": "تابعوا Signature Car Lounge على إنستغرام",
 }

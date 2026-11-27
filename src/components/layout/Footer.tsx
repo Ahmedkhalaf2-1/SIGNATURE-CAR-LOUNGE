@@ -68,12 +68,6 @@ export function Footer() {
               <Link className="underline-link" to={ROUTES.contact}>
                 {t('Get in touch')} <ArrowIcon />
               </Link>
-              <address className="footer-location">
-                <span>{t('Building 7490, King Abdulaziz Rd')}</span>
-                <span>{t('Al Murjan District')}</span>
-                <span>{t('Jeddah 23715')}</span>
-                <span>{t('Saudi Arabia')}</span>
-              </address>
             </div>
           </div>
           <div className="copyright">
