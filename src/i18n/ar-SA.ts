@@ -978,5 +978,21 @@ export const arSA: Record<string, string> = {
   "Contact card downloaded": "تم تنزيل بطاقة جهة الاتصال",
   "Scan to Connect": "امسح للتواصل",
   "QR code linking to this digital card": "رمز QR يفتح هذه البطاقة الرقمية",
-
+  // ---- Location (Footer + Contact) ----
+  "Jeddah": "جدة",
+  "Get directions to Signature Car Lounge in Google Maps (opens in a new tab)": "الاتجاهات إلى Signature Car Lounge في خرائط Google (تفتح في علامة تبويب جديدة)",
+  "Short Address": "العنوان المختصر",
+  "Copy short address JEJB7490": "نسخ العنوان المختصر JEJB7490",
+  "Copied": "تم النسخ",
+  "Copy failed": "تعذّر النسخ",
+  "Map showing the address of Signature Car Lounge in Jeddah": "خريطة تُظهر عنوان Signature Car Lounge في جدة",
+  "VISIT US": "زورونا",
+  "Find": "تفضّلوا بزيارة",
+  "King Abdulaziz Rd": "طريق الملك عبدالعزيز",
+  "Al Murjan District": "حي المرجان",
+  "Jeddah 23715": "جدة 23715",
+  "GET DIRECTIONS": "الاتجاهات",
+  "Saudi Arabia": "المملكة العربية السعودية",
+  "Building 7490, King Abdulaziz Rd": "مبنى 7490، طريق الملك عبدالعزيز",
+  "Follow Signature Car Lounge on Instagram": "تابعوا Signature Car Lounge على إنستغرام",
 }

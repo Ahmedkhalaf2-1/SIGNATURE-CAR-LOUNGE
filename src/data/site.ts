@@ -33,6 +33,9 @@ export const ROUTES = {
   terms: '/signature-terms/',
 } as const
 
+/** Official social profiles. */
+export const INSTAGRAM_URL = 'https://www.instagram.com/signaturecarlounge/'
+
 /** Home-page service cards (copy and imagery from pages/01-home). */
 export const HOME_SERVICE_CARDS = [
   { ...SERVICES[0], title: 'Bespoke detailing', tagline: 'A deeper kind of brilliance.', image: IMAGES.detailing, alt: 'Bespoke detailing automotive service' },

@@ -99,6 +99,68 @@ export function MailIcon({ size = 18 }: { size?: number }) {
   )
 }
 
+/** Instagram glyph: rounded square, lens and flash dot, stroke-only like the rest of the set. */
+export function InstagramIcon({ size = 18 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.2" cy="6.8" r="0.6" />
+    </Svg>
+  )
+}
+
+/** Map pin for the branch location. */
+export function PinIcon({ size = 18 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <path d="M12 21s-6.5-6.2-6.5-11.5a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z" />
+      <circle cx="12" cy="9.5" r="2.3" />
+    </Svg>
+  )
+}
+
+/** Four-cell grid standing for the short national address code. */
+export function AddressCodeIcon({ size = 18 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <rect x="4.5" y="4.5" width="6" height="6" />
+      <rect x="13.5" y="4.5" width="6" height="6" />
+      <rect x="4.5" y="13.5" width="6" height="6" />
+      <path d="M13.5 13.5h6v6h-6z" />
+    </Svg>
+  )
+}
+
+/** Paper plane for "get directions". */
+export function NavigateIcon({ size = 18 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <path d="m3.5 11 17-7-7 17-2.3-7.7L3.5 11Z" />
+      <path d="m11.2 13.3 9.3-9.3" />
+    </Svg>
+  )
+}
+
+/** Two stacked sheets for copy-to-clipboard. */
+export function CopyIcon({ size = 16 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <rect x="8.5" y="8.5" width="11" height="11" />
+      <path d="M15.5 8.5v-4h-11v11h4" />
+    </Svg>
+  )
+}
+
+/** Tick shown once something has been copied. */
+export function CheckIcon({ size = 16 }: { size?: number }) {
+  return (
+    <Svg width={size} height={size}>
+      <path d="m5 12.5 4.5 4.5L19 7.5" />
+    </Svg>
+  )
+}
+
 /** Tray arrow for downloads. */
 export function DownloadIcon({ size = 18 }: { size?: number }) {
   return (

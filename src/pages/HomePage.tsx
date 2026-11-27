@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { Header } from '../components/layout/Header'
 import { Footer } from '../components/layout/Footer'
+import { LocationSection } from '../components/layout/LocationSection'
 import { Hero } from '../components/home/Hero'
 import { Marquee } from '../components/home/Marquee'
 import { Philosophy } from '../components/home/Philosophy'
@@ -30,6 +31,7 @@ export default function HomePage() {
       <GalleryGrid />
       <Difference />
       <EndCta />
+      <LocationSection />
       <Footer />
     </div>
   )
